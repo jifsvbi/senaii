@@ -1,0 +1,7 @@
+{
+  "name": "senai",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
